@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h2 {
+        text-align: center;
+        margin-top: 20VH;
+    }
+
+    .main {
+        background-color: #f1f1f1;
+        width: 30%;
+        margin: auto;
+        padding: 10px;
+        border-radius: 5px;
+
+    }
+    /* From Uiverse.io by nima-mollazadeh */ 
+.button {
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(45deg, #0ce39a, #69007f, #fc0987);
+  border-radius: 10px;
+  font-size: 1.25em;
+  cursor: pointer;
+  margin-left: 38%;
+}
+
+.button span {
+  position: relative;
+  z-index: 1;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  background: #272727;
+  border-radius: 9px;
+  transition: 0.5s;
+}
+
+.button:hover::before {
+  opacity: 0.7;
+}
+
+.button::after {
+  content: "";
+  position: absolute;
+  inset: 0px;
+  background: linear-gradient(45deg, #0ce39a, #69007f, #fc0987);
+  border-radius: 9px;
+  transition: 0.5s;
+  opacity: 0;
+  filter: blur(20px);
+}
+
+.button:hover:after {
+  opacity: 1;
+}
+
+
+
+
+</style>
+
+<body>
+
+    <h2>Upload CCTV Video</h2>
+
+    <div class="main">
+
+        <form action="/upload" method="post" enctype="multipart/form-data">
+
+            <input   type="file" name="video" placeholder="Choose a file"  required>
+            <br><br>
+
+            <button type="submit" class="button"> 
+                <span>Analyze Video</span>
+            </button>
+
+
+        </form>
+    </div>
+
+</body>
+
+</html>
