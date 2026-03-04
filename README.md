@@ -36,5 +36,16 @@ Run
 
 python main.py
 
+Keywords
+
+video summarization python
+opencv video summarization
+python video summary generator
+ai video summarization project
+computer vision video summarization
+python opencv video processing
+automatic video summarization
+video summarization github project
+
 Input video should be placed inside the input folder.
 Output summarized video will be saved in the output folder.
